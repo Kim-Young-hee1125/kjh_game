@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
 <title>꼬마몬 대모험 골드</title>
-<meta name="claude:search" content="옛날 휴대용 게임기 느낌의 몬스터 수집 롤플레잉 게임입니다. 주인공 이름을 정하고 박사에게 첫 꼬마몬을 받은 뒤, 풀숲에서 야생 몬스터와 턴제 배틀을 하고 볼로 잡아 친구로 만들며 체육관 관장에게 도전합니다. 금색 게임기 모양 화면에 도트 그래픽, 방향키와 A/B 버튼으로 플레이하는 레트로 RPG입니다.">
+<meta name="claude:search" content="옛날 휴대용 게임기 느낌의 몬스터 수집 롤플레잉 게임입니다. 주인공 이름을 정하고 박사에게 첫 꼬마몬을 받은 뒤, 풀숲에서 야생 몬스터와 턴제 배틀을 하고 볼로 잡아 친구로 만들고, 진화시키며 세 마을의 체육관 배지를 모아 챔피언에 도전합니다. 금색 게임기 모양 화면에 도트 그래픽, 방향키와 A/B 버튼으로 플레이하는 레트로 RPG입니다.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Jua&display=swap" rel="stylesheet">
 <style>
@@ -74,7 +74,7 @@ button:focus-visible{outline:3px solid #fff;outline-offset:2px}
 </style>
 <header>
 <h1>꼬마몬 대모험 골드</h1>
-<p>첫 꼬마몬을 받고, 풀숲에서 친구를 모아, 황금시티 체육관에 도전하자!</p>
+<p>첫 꼬마몬을 받고, 친구를 모아, 배지 3개를 따서 챔피언에 도전하자!</p>
 </header>
 <div class="gb">
  <div class="scr">
@@ -123,7 +123,8 @@ button:focus-visible{outline:3px solid #fff;outline-offset:2px}
   <li>B를 누른 채로 걸으면 달려요.</li>
   <li>불꽃은 풀에, 풀은 물에, 물은 불꽃에 강해요. 바위 타입은 물과 풀에 약해요.</li>
   <li>야생 꼬마몬은 체력을 깎은 뒤 꼬마볼을 던지면 더 잘 잡혀요.</li>
-  <li>힘들면 집 앞의 엄마나 황금시티 회복센터에서 쉬어요. 저장은 메뉴에서 할 수 있고, 회복하거나 배틀이 끝나면 자동으로 저장돼요.</li>
+  <li>황금시티, 물결마을, 번개시티의 체육관에서 배지 3개를 모으면 챔피언의 탑에 도전할 수 있어요. 스타팅 꼬마몬은 레벨 14에 진화해요.</li>
+  <li>힘들면 집 앞의 엄마나 각 마을 회복센터에서 쉬어요. 저장은 메뉴에서 할 수 있고, 회복하거나 배틀이 끝나면 자동으로 저장돼요.</li>
  </ul>
 </section>
 
@@ -146,7 +147,15 @@ jjak:['................','.....kkkk.......','....kbbbbk......','...kbbbbbbk.....
 banjjak:['....k.....k.....','.....k...k......','......kkk.......','....kkyyykk.....','...kyywyywyk....','...kyykyykyk....','..kzzzzzzzzzk...','.kyyyykzyyyyyk..','kyyyyykzyyyyyyk.','kyywyykzyyywyyk.','kyyyyykzyyyyyyk.','.kyyyykzyyyyyk..','..kkkkkkkkkkk...','..k.k.....k.k...','.k..k.....k..k..'],
 dol:['................','................','.....kkkkkk.....','...kkssssssk....','..kssszsssssk...','.ksssssssszssk..','.kssswkssswksk..','kssssskssskssk..','ksszsssssssssk..','ksssssskkssssk..','kssssssssssszk..','.ksszssssssssk..','.kkssssszsssk...','...kkkkkkkkk....'],
 geobuk:['................','................','.........kkkkk..','...kkkkkk.kgggk.','..kszsszsk.kgwgk','.kszssszssk.kgkk','kssszsssszskkggk','kzsssszssssskgk.','kssszssszsssskk.','kkkkkkkkkkkkkk..','.kgggkkkkkgggk..','.kggk.....kggk..','..kk.......kk...'],
-geum:['.......rr.......','......roor......','.....kyyyyk.....','....kyywyykk....','....kyykyyko....','...kkyyyyyk.oo..','kk.kyyyyyyyk....','kyokyyyyyyyyk.kk','kyyoyyyyyyyyykok','.kyyoyyyyyyyokyk','..kyyyoyyyoyyyk.','...kyyyyyyyyyk..','....kkoyyyokk...','......ro.or.....','.....rr...rr....']
+geum:['.......rr.......','......roor......','.....kyyyyk.....','....kyywyykk....','....kyykyyko....','...kkyyyyyk.oo..','kk.kyyyyyyyk....','kyokyyyyyyyyk.kk','kyyoyyyyyyyyykok','.kyyoyyyyyyyokyk','..kyyyoyyyoyyyk.','...kyyyyyyyyyk..','....kkoyyyokk...','......ro.or.....','.....rr...rr....'],
+hwa2:['..y.........y...','.kyk.......kyk..','.krrk.....krrk..','.krrrkkkkkrrrk..','.krrrrrrrrrrrk..','krrrwrrrrwrrrk..','krrkwkrrkwkrrk..','krrrrrrnrrrrrrk.','.krryyyyyyyrrk.y','..kryyyyyyyrk.yo','..krryyyyyrrkyoy','...krrrrrrrk.yok','..krk.....krk.k.','..kk.......kk...'],
+pong2:['....kyk..kyk....','...kwwk..kwwk...','..kwkkk..kkkwk..','..kbbbbkkbbbbk..','.kbbbbbbbbbbbbk.','kbbbbkbbbbkbbbbk','kbbbbbbbbbbbbbbk','kbbbbbbppbbbbbbk','kbllllllllllllbk','kblllbllllblllbk','kbllllllllllllbk','.kbbllllllllbbk.','.kbbbbbbbbbbbbk.','.kbbk......kbbk.','.kkk........kkk.'],
+ssak2:['.....kpk.kpk....','....kpppkpppk...','....kppyyyppk...','.....kppyppk....','......kkgkk.....','...kkddddddddk..','..kdddddddddddk.','..kddkdddddkddk.','.kdddkdddddkdddk','.kddddddpddddddk','.kdlllllllllllk.','..klllllllllllk.','...kkllllllkk...','....kdk..kdk....','....kk....kk....'],
+ggeul:['..l..........l..','.kkk........kkk.','krrrk......krrrk','krkrk......krkrk','.krk.kk..kk.krk.','..kk.kwk.kwk.kk.','...kkkkkkkkkkk..','..krrrrrrrrrrrk.','.krrrrrrrrrrrrrk','.krrrrrrrrrrrrrk','..krrrrrrrrrrrk.','...kkkkkkkkkkk..','..k.k.k...k.k.k.','.k..k..k.k..k..k'],
+haep:['.....kkkkkk.....','...kkppppppkk...','..kpppwppppppk..','.kppwwppppppppk.','.kppppppppppppk.','.kppkppppppkppk.','.kppppppppppppk.','..kkkkkkkkkkkk..','..kl.kl.kl.kl...','..kl.lk.kl.lk...','...kl.kl.lk.kl..','...kl.lk.kl.lk..','....k..k..k..k..'],
+bat:['k..............k','kk....k..k....kk','kzk..kzkkzk..kzk','kzzk.kzzzzk.kzzk','kzzzkzwzzwzkzzzk','kzzzzzkzzkzzzzzk','.kzzzzzzzzzzzzk.','.kzzzzzwwzzzzzk.','..kzzkzzzzkzzk..','..kzk.kzzk.kzk..','...k...kk...k...'],
+yuntan:['.kk..........kk.','kttk........kttk','kttk.kkkkkk.kttk','kttkkcccccckkttk','.kkcccccccccckk.','..kcckcccckcck..','..kcckwcckwcck..','..kcccknkcccck..','...kcccpcccck...','....krrrrrrk....','...kcccccccck.k.','..kcccccccccckk.','..kcccccccccck..','..kcck....kcck..','..kkk......kkk..'],
+mung:['......kkkk......','....kkwwwwkk....','..kkwwwwwwwwk...','.kwwwwwwwwwwwkk.','kwwwwkwwwwkwwwwk','kwwwwkwwwwkwwwwk','kwwwwwwppwwwwwwk','.kwwwwwwwwwwwwk.','..kkkkkkkkkkkk..','......kyk.......','.....kyyk.......','....kyyyyk......','......kyk.......','.....kyk........','.....kk.........']
 };
 const SPR={};
 for(const k in ART){const c=document.createElement('canvas');c.width=c.height=16;const x=c.getContext('2d');const a=ART[k],off=Math.floor((16-a.length)/2);a.forEach((row,j)=>[...row].forEach((ch,i)=>{if(PAL[ch]){x.fillStyle=PAL[ch];x.fillRect(i,j+off,1,1)}}));SPR[k]=c}
@@ -154,19 +163,27 @@ function spr(k,x,y,sz,flip){ctx.save();ctx.imageSmoothingEnabled=false;if(flip){
 
 /* ---------- 데이터 ---------- */
 const TY={normal:['노말','#9a9a72'],fire:['불꽃','#ee8130'],water:['물','#4f86e8'],grass:['풀','#5fae3c'],electric:['전기','#d8ad10'],flying:['비행','#9a7fe8'],bug:['벌레','#93a81a'],rock:['바위','#a8923a']};
-const EFF={fire:{grass:2,bug:2,water:.5,fire:.5},water:{fire:2,rock:2,grass:.5,water:.5},grass:{water:2,rock:2,fire:.5,flying:.5,bug:.5,grass:.5},electric:{water:2,flying:2,grass:.5,electric:.5},flying:{grass:2,bug:2,rock:.5,electric:.5},bug:{grass:2,fire:.5,flying:.5},rock:{flying:2,bug:2},normal:{rock:.5}};
+const EFF={fire:{grass:2,bug:2,water:.5,fire:.5},water:{fire:2,rock:2,grass:.5,water:.5},grass:{water:2,rock:2,fire:.5,flying:.5,bug:.5,grass:.5},electric:{water:2,flying:2,grass:.5,electric:.5,rock:.5},flying:{grass:2,bug:2,rock:.5,electric:.5},bug:{grass:2,fire:.5,flying:.5},rock:{flying:2,bug:2},normal:{rock:.5}};
 const eff=(a,d)=>(EFF[a]&&EFF[a][d])||1;
-const MV={tackle:['몸통박치기','normal',40],scratch:['할퀴기','normal',40],quick:['전광석화','normal',45],ember:['불꽃세례','fire',45],wheel:['화염바퀴','fire',65],bubble:['물대포','water',45],beam:['거품광선','water',65],leaf:['잎날가르기','grass',45],seed:['씨앗폭탄','grass',65],peck:['쪼기','flying',40],wing:['날개치기','flying',60],shock:['전기쇼크','electric',45],spark:['번개펀치','electric',65],throw:['돌던지기','rock',50],slide:['바위떨구기','rock',70],bite:['벌레먹기','bug',45],sky:['황금날개','flying',80]};
+const MV={tackle:['몸통박치기','normal',40],scratch:['할퀴기','normal',40],quick:['전광석화','normal',45],ember:['불꽃세례','fire',45],wheel:['화염바퀴','fire',65],bubble:['물대포','water',45],beam:['거품광선','water',65],leaf:['잎날가르기','grass',45],seed:['씨앗폭탄','grass',65],peck:['쪼기','flying',40],wing:['날개치기','flying',60],shock:['전기쇼크','electric',45],spark:['번개펀치','electric',65],throw:['돌던지기','rock',50],slide:['바위떨구기','rock',70],bite:['벌레먹기','bug',45],sky:['황금날개','flying',80],blaze:['화염방사','fire',90],surf:['파도타기','water',90],petal:['꽃잎폭풍','grass',90],clamp:['거품집게','water',55],sting:['독침','bug',45],thunder:['천둥','electric',90],chomp:['깨물기','normal',60],rush:['용감한돌진','normal',85]};
 const SP={
-hwa:{n:'화르릉',t:'fire',b:[45,56,42,60],m:[[1,'scratch'],[4,'ember'],[6,'bite'],[9,'wheel']],desc:'꼬리에 작은 불꽃이 타오르는 장난꾸러기 여우.'},
-pong:{n:'퐁당이',t:'water',b:[52,48,55,45],m:[[1,'tackle'],[4,'bubble'],[6,'quick'],[9,'beam']],desc:'물방울을 쏘는 동글동글 개구리. 늘 침착해.'},
-ssak:{n:'새싹콩',t:'grass',b:[55,47,52,44],m:[[1,'tackle'],[4,'leaf'],[6,'quick'],[9,'seed']],desc:'머리의 새싹으로 햇빛을 모으는 느긋한 콩.'},
+hwa:{n:'화르릉',t:'fire',b:[45,56,42,60],evo:[14,'hwa2'],m:[[1,'scratch'],[4,'ember'],[6,'bite'],[9,'wheel']],desc:'꼬리에 작은 불꽃이 타오르는 장난꾸러기 여우.'},
+pong:{n:'퐁당이',t:'water',b:[52,48,55,45],evo:[14,'pong2'],m:[[1,'tackle'],[4,'bubble'],[6,'quick'],[9,'beam']],desc:'물방울을 쏘는 동글동글 개구리. 늘 침착해.'},
+ssak:{n:'새싹콩',t:'grass',b:[55,47,52,44],evo:[14,'ssak2'],m:[[1,'tackle'],[4,'leaf'],[6,'quick'],[9,'seed']],desc:'머리의 새싹으로 햇빛을 모으는 느긋한 콩.'},
 dotori:{n:'도토리쥐',t:'normal',b:[40,45,38,55],m:[[1,'scratch'],[5,'quick']]},
 jjak:{n:'짹짹이',t:'flying',b:[40,42,36,58],m:[[1,'peck'],[6,'quick'],[9,'wing']]},
 banjjak:{n:'반짝벌레',t:'electric',b:[42,48,40,50],m:[[1,'bite'],[4,'shock'],[9,'spark']]},
 dol:{n:'돌멩군',t:'rock',b:[45,50,62,25],m:[[1,'tackle'],[4,'throw'],[10,'slide']]},
 geobuk:{n:'바위거북',t:'rock',b:[58,52,66,30],m:[[1,'tackle'],[4,'throw'],[7,'bite'],[11,'slide']]},
-geum:{n:'금빛날개',t:'flying',b:[70,66,58,70],m:[[1,'peck'],[1,'ember'],[1,'wing'],[1,'sky']]}
+geum:{n:'금빛날개',t:'flying',b:[70,66,58,70],m:[[1,'peck'],[1,'ember'],[1,'wing'],[1,'sky']]},
+hwa2:{n:'화염여우',t:'fire',b:[60,74,56,76],m:[[1,'scratch'],[4,'ember'],[6,'bite'],[9,'wheel'],[18,'blaze']]},
+pong2:{n:'첨벙개구리',t:'water',b:[70,64,72,58],m:[[1,'tackle'],[4,'bubble'],[6,'quick'],[9,'beam'],[18,'surf']]},
+ssak2:{n:'꽃잎콩',t:'grass',b:[74,62,70,56],m:[[1,'tackle'],[4,'leaf'],[6,'quick'],[9,'seed'],[18,'petal']]},
+ggeul:{n:'뽀글게',t:'water',b:[48,60,64,35],m:[[1,'scratch'],[5,'bubble'],[11,'clamp']]},
+haep:{n:'해파링',t:'water',b:[50,48,45,58],m:[[1,'sting'],[5,'bubble'],[12,'beam']]},
+bat:{n:'박쥐돌이',t:'flying',b:[50,56,45,72],m:[[1,'peck'],[8,'bite'],[11,'wing']]},
+yuntan:{n:'윤탄',t:'normal',b:[64,68,58,74],m:[[1,'tackle'],[1,'quick'],[8,'chomp'],[16,'rush']],desc:'꼬리를 살랑살랑 흔드는 용감한 강아지.'},
+mung:{n:'뭉게찌릿',t:'electric',b:[56,64,52,62],m:[[1,'tackle'],[1,'shock'],[13,'spark'],[20,'thunder']]}
 };
 function stats(m){const b=SP[m.sp].b,L=m.lvl;m.maxhp=Math.floor(b[0]*L/20)+L+10;m.atk=Math.floor(b[1]*L/25)+5;m.def=Math.floor(b[2]*L/25)+5;m.spd=Math.floor(b[3]*L/25)+5}
 function makeMon(id,l){const m={sp:id,name:SP[id].n,lvl:l,exp:0,moves:[]};stats(m);m.hp=m.maxhp;m.disp=m.hp;for(const [lv,mv] of SP[id].m)if(lv<=l&&!m.moves.includes(mv)){m.moves.push(mv);if(m.moves.length>4)m.moves.shift()}return m}
@@ -174,14 +191,43 @@ const need=L=>10+L*8;
 function J(w,p){const c=w.charCodeAt(w.length-1);let b=-1;if(c>=0xAC00&&c<=0xD7A3)b=(c-0xAC00)%28;if(p==='로')return w+(b>0&&b!==8?'으로':'로');return w+(b>0?p[0]:p[1])}
 
 /* ---------- 지도 ---------- */
-const MAP=['TTTTTTTTTTTTTTTTTTTTTTTT','T......................T','T..GGGGGG.....CCCCC....T','T..GGGGGG.....CCCCC....T','T..WWWDWW.....WWDWW....T','T.....:.........:......T','T.f...:::::::::::......T','T..........::.........fT','T.###......::....ff....T','TTTTTTTTTTT::TTTTTTTTTTT',
-'T,,,,,,,...::...,,,,,,,T','T,,,,,,,...::...,,,,,,,T','T,,,,,,....::....,,,,,,T','TTTT.......::.......TTTT','T~~~~......::.....,,,,,T','T~~~~..S...::.....,,,,,T','T~~~~......::.....,,,,,T','T.......,,,::,,,.......T','T.......,,,::,,,.......T','T.......,,,::,,,..f....T','TTTTTTTTTTT::TTTTTTTTTTT',
-'T..........::..........T','T..RRRRR...::...BBBBBB.T','T..RRRRR...::...BBBBBB.T','T..WWDWW...::...WWWDWW.T','T....:.....::......:...T','T....:::::::::::::::...T','T..f.......S...........T','T......ff.......ff.....T','T...###.........~~~~...T','T...............~~~~...T','TTTTTTTTTTTTTTTTTTTTTTTT'].map(r=>r.padEnd(24,'.').slice(0,24));
-const MW=24,MH=MAP.length;
+const MAP=['TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT',
+'T......................T,,,,,,....,,,,,T~~~~~~~~~~~~~~~T',
+'T..GGGGGG.....CCCCC....T,,,,,,....,,,,,T::::::::::::::~T',
+'T..GGGGGG.....CCCCC....T~~~~..........,T.UUUUU...CCCC.~T',
+'T..WWWDWW.....WWDWW....T~~~~...ooo....,T.UUUUU...CCCC.~T',
+'T.....:.........:......T~~~~..........,T.WWDWW...WDWW.~T',
+'T.f...:::::::::::::::::::::::::::::::::::::::::::::::.~T',
+'T..........::.........fT..,,,,,...,,,,.T.....:........~T',
+'T.###......::....ff....T..,,,,,...,,,,.T.RRRR.:..f....~T',
+'TTTTTTTTTTT::TTTTTTTTTTT.....o.....o...T.WDWW.:.......~T',
+'T,,,,,,,...::...,,,,,,,T,,,,,,,....,,,,T......::::::..~T',
+'T,,,,,,,...::...,,,,,,,T,,,,,,,....,,,,T...f.......:..~T',
+'T,,,,,,....::....,,,,,,TTTTTTTTTTTTTTTTTTTTTTTTTTTT:TTTT',
+'TTTT.......::.......TTTTTTTTTTTTTTTTTTTTo,,,,,.....:.ooT',
+'T~~~~......::.....,,,,,TTTTTTTTTTTTTTTTTo,,,,,.....:.,oT',
+'T~~~~..S...::.....,,,,,TTTTTTTTTTTTTTTTToo...o.....:,,oT',
+'T~~~~......::.....,,,,,TTTTTTTTTTTTTTTTTo,,,....,,.:,,oT',
+'T.......,,,::,,,.......TTTTTTTTTTTTTTTTTo,,,o...,,.:,,oT',
+'T.......,,,::,,,.......TTTTTTTTTTTTTTTTTo.......o..:..oT',
+'T.......,,,::,,,..f....TTTTTTTTTTTTTTTTToo,,,,.....:,ooT',
+'TTTTTTTTTTT::TTTTTTTTTTTTTTTTTTTTTTTTTTTooooooooooo:oooT',
+'T..........::..........T...........................:...T',
+'T..RRRRR...::...BBBBBB.T..HHHHHHH.......EEEEEE.....:...T',
+'T..RRRRR...::...BBBBBB.T..HHHHHHH.......EEEEEE.....:...T',
+'T..WWDWW...::...WWWDWW.T..WWWDWWW.......WWDWWW.....:...T',
+'T....:.....::......:...T.....:............:........:...T',
+'T....:::::::::::::::...T.....:::::::::::::::::::::::...T',
+'T..f.......S...........T..f.........CCCC..............fT',
+'T......ff.......ff.....T.....RRRR...CCCC......RRRR.....T',
+'T...###.........~~~~...T.....WDWW...WDWW......WWDW.....T',
+'T...............~~~~...T...............................T',
+'TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT'];
+const MW=MAP[0].length,MH=MAP.length;
 const tile=(x,y)=>(y<0||y>=MH||x<0||x>=MW)?'T':MAP[y][x];
-const SOLID='TRBCGW~#SD';
+const SOLID='TRBCGW~#SDUEHo';
 const DIRS={up:[0,-1],down:[0,1],left:[-1,0],right:[1,0]},OPP={up:'down',down:'up',left:'right',right:'left'};
-const LABELS=[[6,3,'체육관'],[16.5,3,'회복센터'],[5.5,23,'우리집'],[19,23,'연구소']];
+const LABELS=[[6,3,'바위 체육관'],[16.5,3,'회복센터'],[5.5,23,'우리집'],[19,23,'연구소'],[43.5,4,'물 체육관'],[51,4,'회복센터'],[29.5,23,'챔피언의 탑'],[43,23,'전기 체육관'],[38,28,'회복센터']];
 
 /* ---------- 상태 ---------- */
 let G=null,mode='title',ui=null,busy=false,B=null,FX=null,nameOpen=false;
@@ -206,7 +252,7 @@ function tag(t,x,y){ctx.fillStyle=TY[t][1];rr(x,y,28,10,3);ctx.fill();txt(TY[t][
 
 /* ---------- 사람 ---------- */
 const SKIN='#f6cfa5';
-const LOOK={player:{hat:'#d93b3b',hair:'#2b2b2b',shirt:'#d93b3b',pants:'#2d4a7a'},prof:{hair:'#dcdcdc',shirt:'#ffffff',pants:'#5a6b8c'},mom:{hair:'#7a4a2a',shirt:'#ff8fb1',pants:'#c05a7a'},girl:{hair:'#f2a541',shirt:'#e85d75',pants:'#7a3a8a'},kid:{hair:'#2b2b2b',shirt:'#3fa7d6',pants:'#2d4a7a'},bug:{hat:'#3fb950',hair:'#5b3a20',shirt:'#f2e27a',pants:'#3a6b3a'},leader:{hair:'#6b4b2a',shirt:'#e8b923',pants:'#6b4b2a'},nurse:{hair:'#ff8fb1',shirt:'#ffffff',pants:'#ffd0e0',hat:'#ffffff'},old:{hair:'#eeeeee',shirt:'#8a6d4b',pants:'#4b3a2a'}};
+const LOOK={player:{hat:'#d93b3b',hair:'#2b2b2b',shirt:'#d93b3b',pants:'#2d4a7a'},prof:{hair:'#dcdcdc',shirt:'#ffffff',pants:'#5a6b8c'},mom:{hair:'#7a4a2a',shirt:'#ff8fb1',pants:'#c05a7a'},girl:{hair:'#f2a541',shirt:'#e85d75',pants:'#7a3a8a'},kid:{hair:'#2b2b2b',shirt:'#3fa7d6',pants:'#2d4a7a'},bug:{hat:'#3fb950',hair:'#5b3a20',shirt:'#f2e27a',pants:'#3a6b3a'},leader:{hair:'#6b4b2a',shirt:'#e8b923',pants:'#6b4b2a'},guard:{hat:'#2d4a7a',hair:'#2b2b2b',shirt:'#3a5ea8',pants:'#24365e'},fisher:{hat:'#f2e27a',hair:'#5b3a20',shirt:'#4aa8e8',pants:'#5b4a3a'},water:{hair:'#3a86ff',shirt:'#bfe6ff',pants:'#2459b8'},hiker:{hat:'#8a5a33',hair:'#3a2a1a',shirt:'#c0702a',pants:'#5b4a3a'},elec:{hair:'#ffd23f',shirt:'#2b2b2b',pants:'#ffd23f'},champ:{hair:'#c0392b',shirt:'#1d1a2b',pants:'#c0392b',hat:'#ffcf33'},nurse:{hair:'#ff8fb1',shirt:'#ffffff',pants:'#ffd0e0',hat:'#ffffff'},old:{hair:'#eeeeee',shirt:'#8a6d4b',pants:'#4b3a2a'}};
 function person(px,py,dir,L,walk){
  px=Math.round(px);py=Math.round(py)-(walk?1:0);
  ctx.fillStyle='rgba(0,0,0,.22)';ctx.beginPath();ctx.ellipse(px+8,py+15+(walk?1:0),6,2,0,0,7);ctx.fill();
@@ -236,7 +282,19 @@ const NPCS=[
  {x:6,y:5,d:'down',look:'leader',talk:leaderTalk},
  {x:17,y:5,d:'down',look:'nurse',talk:nurseTalk},
  {x:19,y:8,d:'left',look:'old',talk:async()=>{await msg('할아버지: 관장 단단은 바위 타입 꼬마몬을 쓴다네. 물과 풀 기술에 약하지!');await msg('레벨을 충분히 올리고, 풀숲에서 새 친구도 잡아서 함께 가 보게.')}},
- {x:21,y:2,d:'down',look:'bird',talk:birdTalk,cond:()=>G.flags.badge&&!G.flags.goldbird}
+ {x:21,y:2,d:'down',look:'bird',talk:birdTalk,cond:()=>G.flags.badge&&!G.flags.goldbird},
+ {x:24,y:6,d:'left',look:'guard',talk:()=>msg('경비원: 이 앞은 2번 도로와 물결마을이야. 바위 배지가 있어야 지나갈 수 있단다!'),cond:()=>!G.flags.badge},
+ {x:31,y:9,d:'up',look:'fisher',talk:()=>trainerTalk('fisher','낚시꾼 바다: 바다에서 낚은 내 꼬마몬들 실력 좀 볼래?','바다: 물 타입은 풀이나 전기 기술에 약해. 관장님도 마찬가지야!')},
+ {x:43,y:6,d:'down',look:'water',talk:()=>gymTalk('gym2','badge2','물결 배지',['관장 물결: 물결마을 체육관에 온 걸 환영해!','파도처럼 몰아치는 내 꼬마몬들, 막을 수 있겠어?'],'관장 물결: 남쪽 바위 협곡을 지나면 번개시티가 나와. 거기 관장은 엄청 빨라!')},
+ {x:51,y:6,d:'down',look:'nurse',talk:nurseAt(50,6)},
+ {x:46,y:10,d:'left',look:'old',talk:()=>msg('뱃사공: 남쪽 바위 협곡을 지나면 번개시티야. 물결 배지가 있어야 협곡 문이 열린대.')},
+ {x:51,y:12,d:'up',look:'guard',talk:()=>msg('경비원: 바위 협곡은 위험해! 물결 배지를 가진 트레이너만 지나갈 수 있어.'),cond:()=>!G.flags.badge2},
+ {x:46,y:18,d:'right',look:'hiker',talk:()=>trainerTalk('hiker','등산가 바우: 협곡에서 단련한 내 꼬마몬들이다! 받아라!','바우: 전기 타입은 바위 타입에게 잘 안 통해. 돌멩군을 데려가 봐!')},
+ {x:42,y:25,d:'down',look:'elec',talk:()=>gymTalk('gym3','badge3','번개 배지',['관장 찌릿: 번개시티 체육관 관장, 찌릿이야!','번개보다 빠른 내 꼬마몬들을 따라올 수 있을까?'],'관장 찌릿: 배지 3개를 다 모았구나! 이제 챔피언의 탑에 도전해 봐!')},
+ {x:29,y:25,d:'down',look:'champ',talk:champTalk},
+ {x:38,y:30,d:'up',look:'nurse',talk:nurseAt(37,30)},
+ {x:8,y:24,d:'down',look:'dog',talk:dogTalk,cond:()=>!G.flags.yuntan},
+ {x:33,y:27,d:'down',look:'kid',talk:()=>msg('꼬마: 챔피언은 여러 타입을 섞어서 써! 친구들을 골고루 키워 가.')}
 ];
 NPCS.forEach(n=>n.d0=n.d);
 const vis=n=>!n.cond||n.cond();
@@ -244,7 +302,12 @@ const npcAt=(x,y)=>NPCS.find(n=>n.x===x&&n.y===y&&vis(n));
 
 const TR={
  minsu:{id:'minsu',name:'곤충소년 민수',team:[['banjjak',4],['dotori',5]],lose:'으악, 졌다! 너 진짜 세구나!'},
- leader:{id:'leader',name:'관장 단단',team:[['dol',6],['geobuk',8]],lose:'크윽... 내 바위가 부서지다니!'}
+ leader:{id:'leader',name:'관장 단단',team:[['dol',6],['geobuk',8]],lose:'크윽... 내 바위가 부서지다니!'},
+ fisher:{id:'fisher',name:'낚시꾼 바다',team:[['ggeul',9],['haep',10]],lose:'으아, 놓쳤다! 큰 거였는데!'},
+ gym2:{id:'gym2',name:'관장 물결',team:[['haep',12],['ggeul',13],['pong2',15]],lose:'파도가... 잔잔해졌어. 네가 이겼어!'},
+ hiker:{id:'hiker',name:'등산가 바우',team:[['dol',13],['bat',14]],lose:'허허, 산보다 단단한 녀석이구먼!'},
+ gym3:{id:'gym3',name:'관장 찌릿',team:[['banjjak',16],['bat',17],['mung',19]],lose:'찌릿찌릿... 감전된 것처럼 놀랐어!'},
+ champ:{id:'champ',name:'챔피언 별',team:[['jjak',20],['geobuk',20],['mung',21],['hwa2',22]],lose:'...멋지다. 오늘부터 네가 챔피언이야!'}
 };
 
 async function momTalk(){
@@ -254,13 +317,15 @@ async function momTalk(){
  if(G.flags.starter&&G.items.pot<3){G.items.pot=3;await msg('엄마: 상처약도 3개 챙겨 가렴. 조심하고!')}
  save();
 }
-async function nurseTalk(){
+function nurseTalk(){return nurseAt(16,5)()}
+function nurseAt(rx,ry){return async()=>{
  await msg('간호사: 어서 오세요! 꼬마몬들을 쉬게 해 드릴게요.');
- healAll();G.respawn=[16,5,'down'];
+ healAll();G.respawn=[rx,ry,'down'];
  await msg('딩동댕~ 모두 건강해졌어요!');
  if(G.items.ball<5){G.items.ball=5;await msg('꼬마볼도 5개로 채워 드렸어요. 또 오세요!')}
+ if(G.items.pot<3){G.items.pot=3;await msg('상처약도 3개로 채워 드렸어요!')}
  save();
-}
+}}
 async function profTalk(){
  if(G.flags.starter){await msg('박사: 꼬마몬과 사이좋게 지내고 있니? 체력이 떨어지면 엄마나 회복센터에서 쉬렴.');return}
  await msg(`박사: 오, ${J(G.name,'이가')} 왔구나! 기다리고 있었단다.`);
@@ -295,9 +360,48 @@ async function leaderTalk(){
  G.flags.badge=true;save();
  await msg('관장 단단: 대단하다! 이 바위 배지를 받아라!');
  await msg(`${J(G.name,'은는')} 바위 배지를 받았다!`);
- await celebrate();
- await msg('관장 단단: ...그런데 방금 회복센터 옆으로 금빛 새가 내려앉는 걸 봤다. 가 보겠나?');
+ await celebrate('바위 체육관 클리어! 바위 배지 획득','#a8923a');
+ await msg('관장 단단: 동쪽 길이 열렸다. 2번 도로를 지나 물결마을에 가 보거라!');
+ await msg('...그런데 방금 회복센터 옆으로 금빛 새가 내려앉는 걸 봤다. 가 보겠나?');
  save();
+}
+async function dogTalk(){
+ if(!G.flags.starter){await msg('윤탄: 멍멍! (꼬리를 살랑살랑 흔든다. 먼저 연구소 박사님을 만나고 오자!)');return}
+ await msg('윤탄: 멍! 멍멍!');
+ await msg('윤탄이 같이 모험을 떠나고 싶다는 눈빛으로 바라보고 있다.');
+ const k=await menu(['데려가자!','조금 이따가'],{x:150,y:84,w:84,cancel:true});
+ if(k!==0){await msg('윤탄: 낑... (여기서 기다리고 있을게!)');return}
+ const lv=Math.max(5,...G.party.map(m=>m.lvl));const m=makeMon('yuntan',lv);
+ G.flags.yuntan=true;
+ if(G.party.length<6){G.party.push(m);await msg(`윤탄이 친구가 되었다! (Lv${lv})`)}
+ else{(G.box=G.box||[]).push(m);await msg('윤탄이 친구가 되었다! 친구가 가득 차서 보관함에서 기다린다.')}
+ await msg('윤탄: 멍멍! (신나서 빙글빙글 돈다)');save();
+}
+async function trainerTalk(id,intro,after){
+ if(G.flags[id]){await msg(after);return}
+ await msg(intro);
+ if(await battle(TR[id])==='win'){G.flags[id]=true;save()}
+}
+async function gymTalk(id,flag,badge,intro,after){
+ if(G.flags[flag]){await msg(after);return}
+ for(const l of intro)await msg(l);
+ if(await battle(TR[id])!=='win')return;
+ G.flags[flag]=true;save();
+ await msg(`${TR[id].name}: 대단해! 이 ${J(badge,'을를')} 받아!`);
+ await msg(`${J(G.name,'은는')} ${J(badge,'을를')} 받았다!`);
+ await celebrate(`${TR[id].name.replace('관장 ','')} 체육관 클리어! ${badge} 획득`,flag==='badge2'?'#3a86ff':'#ffd23f');
+ await msg(after);save();
+}
+async function champTalk(){
+ if(G.flags.champ){await msg(`챔피언 별: 어서 와, 챔피언 ${G.name}! 언제든 다시 겨뤄 보자.`);const k=await menu(['다시 승부!','다음에'],{x:150,y:84,w:84,cancel:true});if(k===0)await battle(TR.champ);return}
+ if(!(G.flags.badge&&G.flags.badge2&&G.flags.badge3)){await msg('챔피언 별: 배지 3개를 모두 모아 오면 상대해 주지. 기다리고 있을게!');return}
+ await msg('챔피언 별: 배지 3개를 모두 모은 트레이너는 오랜만이야.');
+ await msg('나는 이 지방의 챔피언, 별! 너와 꼬마몬의 힘을 전부 보여 줘!');
+ if(await battle(TR.champ)!=='win')return;
+ G.flags.champ=true;save();
+ await celebrate('새로운 챔피언 탄생! 정말 최고야!','#ffcf33',true);
+ await msg(`챔피언 별: ${G.name}, 꼬마몬들과 함께한 이 모험을 잊지 마!`);
+ await msg('(엔딩! 하지만 모험은 계속돼. 아직 못 만난 꼬마몬을 찾아 보자!)');save();
 }
 async function birdTalk(){
  await msg('금빛 깃털이 반짝이는 커다란 새가 이쪽을 바라보고 있다...');
@@ -310,6 +414,14 @@ const TH={
  '19,24':async()=>{await msg('꼬마몬 연구소. 문 앞에 박사님이 계신다.')},
  '6,4':async()=>{await msg('황금시티 체육관. 관장님이 문 앞에서 도전자를 기다린다!')},
  '16,4':nurseTalk,
+ '43,5':async()=>{await msg('물결마을 체육관. 관장님이 문 앞에 서 있다!')},
+ '50,5':nurseAt(50,6),
+ '42,9':async()=>{await msg('바닷가 집. 창문 너머로 파도 소리가 들린다.')},
+ '29,24':async()=>{await msg('챔피언의 탑. 배지 3개를 모은 트레이너만 도전할 수 있다.')},
+ '42,24':async()=>{await msg('번개시티 체육관. 문에서 찌릿찌릿 소리가 난다!')},
+ '37,29':nurseAt(37,30),
+ '30,29':async()=>{await msg('번개시티 주민의 집. 전등이 반짝반짝 켜져 있다.')},
+ '48,29':async()=>{await msg('발전소 직원의 집. 아무도 없는 것 같다.')},
  '7,15':async()=>{await msg('1번 도로   ↑ 황금시티   ↓ 새싹마을')},
  '11,27':async()=>{await msg('새싹마을: 새싹처럼 무럭무럭 자라는 마을')}
 };
@@ -317,7 +429,7 @@ const TH={
 /* ---------- 대화와 메뉴 ---------- */
 function msg(t){return new Promise(res=>{const lines=wrapLines(t,214,9),pages=[];for(let i=0;i<lines.length;i+=2)pages.push(lines.slice(i,i+2));ui={type:'msg',pages,pi:0,shown:0,len:pages.map(p=>p.join('').length),res}})}
 function menu(opts,o={}){return new Promise(res=>{ui=Object.assign({type:'menu',opts,i:0,x:150,y:40,w:84,cols:1,cancel:true},o,{res})})}
-function celebrate(){return new Promise(res=>{ui={type:'end',res,t:performance.now()}})}
+function celebrate(sub,col,champ){return new Promise(res=>{ui={type:'end',res,t:performance.now(),sub,col,champ}})}
 async function partyMenu(cancel=true,forced=false){
  while(true){const k=await menu(G.party.map(m=>m.name),{kind:'party',cancel});if(k<0)return k;if(forced&&G.party[k].hp<=0){await msg('기절해서 싸울 수 없어!');continue}if(forced&&k===B.cur)continue;return k}
 }
@@ -342,18 +454,19 @@ function tryMove(d){
  if(SOLID.includes(tile(nx,ny))||npcAt(nx,ny))return false;
  P.tx=nx;P.ty=ny;P.t=0;P.moving=true;P.step^=1;return true;
 }
-const WILD=[['dotori',2,4,35],['jjak',2,4,30],['banjjak',3,5,25],['dol',3,5,10]];
+const ZONES={r1:[['dotori',2,4,35],['jjak',2,4,30],['banjjak',3,5,25],['dol',3,5,10]],r2:[['ggeul',7,9,35],['haep',7,9,30],['jjak',8,10,20],['dotori',8,10,15]],r3:[['bat',11,13,35],['dol',11,13,25],['mung',12,14,25],['banjjak',12,14,15]]};
+const zoneAt=(x,y)=>x>=40&&y>=13?'r3':x>=24?'r2':'r1';
 function onStep(){
  G.steps=(G.steps||0)+1;if(G.steps%15===0)save();
  if(tile(P.x,P.y)===','&&Math.random()<.13&&G.party.some(m=>m.hp>0)){
-  let r=Math.random()*100,w=WILD[0];for(const e of WILD){if(r<e[3]){w=e;break}r-=e[3]}
+  const WILD=ZONES[zoneAt(P.x,P.y)];let r=Math.random()*100,w=WILD[0];for(const e of WILD){if(r<e[3]){w=e;break}r-=e[3]}
   const lv=w[1]+Math.floor(Math.random()*(w[2]-w[1]+1));
   P.path=null;P.goal=null;script(async()=>{await battle({team:[[w[0],lv]]});save()});
  }
 }
 function interact(){
  const [dx,dy]=DIRS[P.dir],fx=P.x+dx,fy=P.y+dy,n=npcAt(fx,fy);
- if(n){script(async()=>{if(n.look!=='bird')n.d=OPP[P.dir];await n.talk();n.d=n.d0});return}
+ if(n){script(async()=>{if(n.look!=='bird'&&n.look!=='dog')n.d=OPP[P.dir];await n.talk();n.d=n.d0});return}
  const h=TH[fx+','+fy];if(h)script(h);
 }
 async function startMenu(){
@@ -366,7 +479,7 @@ async function startMenu(){
    if(s===0&&i>0){G.party.splice(i,1);G.party.unshift(m);await msg(`${J(m.name,'이가')} 맨 앞에 섰다!`)}
    else if(s===0)await msg(`${J(m.name,'은는')} 이미 맨 앞이야!`);
    if(s===1)await msg(`${m.name} (${TY[SP[m.sp].t][0]} 타입, Lv${m.lvl})\n기술: ${m.moves.map(x=>MV[x][0]).join(', ')}`);
-  }else if(k===1){await msg(`꼬마볼 ${G.items.ball}개, 상처약 ${G.items.pot}개를 가지고 있다.${G.flags.badge?' 바위 배지도 반짝반짝 빛난다!':''}${G.box&&G.box.length?` 보관함에 꼬마몬 ${G.box.length}마리.`:''}`)}
+  }else if(k===1){await msg(`꼬마볼 ${G.items.ball}개, 상처약 ${G.items.pot}개를 가지고 있다.${(()=>{const b=[G.flags.badge&&'바위',G.flags.badge2&&'물결',G.flags.badge3&&'번개'].filter(Boolean);return b.length?` 배지: ${b.join(', ')} (${b.length}/3)`:''})()}${G.flags.champ?' 챔피언 트로피도 있다!':''}${G.box&&G.box.length?` 보관함에 꼬마몬 ${G.box.length}마리.`:''}`)}
   else if(k===2){await msg('십자키를 밀어서 걷거나, 화면에서 가고 싶은 곳을 톡 눌러 봐. 사람을 누르면 다가가서 말을 걸어!');await msg('B 버튼을 누른 채로 걸으면 달릴 수 있어. 메뉴와 기술은 화면에서 바로 눌러 골라도 돼.');await msg('모험은 자주 자동으로 저장돼. 메뉴에서 직접 저장할 수도 있어!')}
   else if(k===3){save();await msg('모험을 저장했다!')}
   else return;
@@ -467,10 +580,12 @@ async function afterFaints(){
  return null;
 }
 async function gainExp(m,g){
- m.exp+=g;await msg(`${J(m.name,'은는')} 경험치 ${g}을 얻었다!`);
+ m.exp+=g;await msg(`${J(m.name,'은는')} 경험치를 ${g} 얻었다!`);
  while(m.exp>=need(m.lvl)){
   m.exp-=need(m.lvl);m.lvl++;const old=m.maxhp;stats(m);m.hp+=m.maxhp-old;
   await msg(`${m.name}의 레벨이 올랐다! (Lv${m.lvl})`);
+  const ev=SP[m.sp].evo;
+  if(ev&&m.lvl>=ev[0]){const old=m.name,keep=m.name===SP[m.sp].n;await msg(`어라...? ${old}의 모습이...!`);B&&(B.evo={t:performance.now(),from:m.sp,to:ev[1]});await wait(1600);m.sp=ev[1];if(keep)m.name=SP[m.sp].n;const o2=m.maxhp;stats(m);m.hp+=m.maxhp-o2;B&&(B.evo=null);await msg(`축하해! ${J(old,'은는')} ${J(SP[m.sp].n,'로')} 진화했다!`)}
   for(const [l,mv] of SP[m.sp].m)if(l===m.lvl&&!m.moves.includes(mv)){if(m.moves.length>=4)m.moves.shift();m.moves.push(mv);await msg(`${J(m.name,'은는')} ${J(MV[mv][0],'을를')} 배웠다!`)}
  }
 }
@@ -491,7 +606,7 @@ async function throwBall(){
 }
 
 /* ---------- 타일 ---------- */
-const RC={R:['#d9483b','#a8302a'],B:['#2a9d8f','#1d6f65'],C:['#ef5d6a','#b63b49'],G:['#efbf2a','#b8860b']};
+const RC={R:['#d9483b','#a8302a'],B:['#2a9d8f','#1d6f65'],C:['#ef5d6a','#b63b49'],G:['#efbf2a','#b8860b'],U:['#3a86ff','#2459b8'],E:['#ffd23f',INK],H:['#c0392b','#ffcf33']};
 function drawTile(c,x,y,now){
  const X=x*16,Y=y*16,h=(Math.imul(x,73856093)^Math.imul(y,19349663))>>>0;
  const R=(col,a,b,w,hh)=>{ctx.fillStyle=col;ctx.fillRect(X+a,Y+b,w,hh)};
@@ -502,11 +617,12 @@ function drawTile(c,x,y,now){
   if(c==='D'){R(INK,3,3,10,13);R('#9a6234',4,4,8,12);R('#7a4a26',4,9,8,1);R('#ffcf33',10,11,1,1)}
   else if(x%2===0){R(INK,3,4,10,7);R('#8fd0ff',4,5,8,5);R('#ffffff',4,5,2,2)}return}
  R('#97dc72',0,0,16,16);
- if(c==='.'){if(h%5===0){R('#6fc155',(h>>4)%12+2,(h>>9)%10+3,1,2);R('#6fc155',(h>>4)%12+4,(h>>9)%10+3,1,2)}return}
+ if(c==='.'){if(x>=40&&y>=13&&y<=20){R('#d6c08a',0,0,16,16);if(h%4===0)R('#b9a26c',(h>>3)%13+1,(h>>7)%13+1,2,1);return}if(h%5===0){R('#6fc155',(h>>4)%12+2,(h>>9)%10+3,1,2);R('#6fc155',(h>>4)%12+4,(h>>9)%10+3,1,2)}return}
  if(c===','){R('#5fbf48',0,0,16,16);for(const [a,b] of [[1,1],[9,2],[4,9],[11,10]]){R('#2f8a3a',a,b+2,1,4);R('#2f8a3a',a+1,b+1,1,5);R('#2f8a3a',a+2,b+2,1,4);R('#a5ea82',a+1,b+1,1,1)}return}
  if(c==='T'){R('#6b3f22',6,10,4,6);ctx.fillStyle=INK;circ(X+8,Y+7,8);ctx.fillStyle='#1f6e3a';circ(X+8,Y+7,7);ctx.fillStyle='#2f9a4c';circ(X+7,Y+6,5);ctx.fillStyle='#5cc06a';circ(X+5,Y+4,2);return}
  if(c==='f'){for(const [a,b,col] of [[3,3,'#ff6b8a'],[10,5,'#ffcf33'],[5,10,'#ffffff'],[12,11,'#ff6b8a']]){R(col,a-1,b,3,1);R(col,a,b-1,1,3);R('#e8a400',a,b,1,1)}return}
  if(c==='#'){R('#7a4a26',1,4,2,11);R('#7a4a26',13,4,2,11);R('#a87444',0,6,16,2);R('#a87444',0,11,16,2);return}
+ if(c==='o'){R('#d6c08a',0,0,16,16);ctx.fillStyle=INK;circ(X+8,Y+9,7);ctx.fillStyle='#8d8f99';circ(X+8,Y+9,6);ctx.fillStyle='#b7b9c2';circ(X+6,Y+7,3);return}
  if(c==='S'){R('#6b3f22',7,9,2,7);R(INK,1,2,14,9);R('#c98e4f',2,3,12,7);R('#8a5a33',4,5,8,1);R('#8a5a33',4,7,6,1);return}
 }
 function drawWorld(now){
@@ -517,7 +633,7 @@ function drawWorld(now){
  for(let y=y0;y<=y0+11;y++)for(let x=x0;x<=x0+15;x++)drawTile(tile(x,y),x,y,now);
  for(const [x,y,s] of LABELS)txt(s,x*16,y*16+4,8,'#fff','center',INK);
  if(P.path&&P.mark){const b=Math.round(Math.sin(now/120));ctx.strokeStyle='#fff';ctx.lineWidth=1.5;ctx.strokeRect(P.mark.x*16+2-b,P.mark.y*16+2-b,12+2*b,12+2*b)}
- const acts=NPCS.filter(vis).map(n=>({y:n.y,f:()=>n.look==='bird'?spr('geum',n.x*16-3,n.y*16-8+Math.round(Math.sin(now/300)*2),22):person(n.x*16,n.y*16-4,n.d,LOOK[n.look],0)}));
+ const acts=NPCS.filter(vis).map(n=>({y:n.y,f:()=>n.look==='bird'?spr('geum',n.x*16-3,n.y*16-8+Math.round(Math.sin(now/300)*2),22):n.look==='dog'?spr('yuntan',n.x*16,n.y*16-2-(Math.floor(now/400)%3===0?1:0),16):person(n.x*16,n.y*16-4,n.d,LOOK[n.look],0)}));
  const walk=P.moving&&P.t<.5?(P.step?1:2):0;
  acts.push({y:ry,f:()=>{person(rx*16,ry*16-4,P.dir,LOOK.player,walk);
   if(!P.moving&&tile(P.x,P.y)===','){const X=P.x*16,Y=P.y*16;ctx.fillStyle='#5fbf48';ctx.fillRect(X+2,Y+11,12,5);ctx.fillStyle='#2f8a3a';for(const a of [3,6,9,12]){ctx.fillRect(X+a,Y+9,1,4)}}}});
@@ -537,7 +653,7 @@ function drawBattle(now){
  const blink=w=>B.hit&&B.hit.who===w&&now-B.hit.t<480&&Math.floor((now-B.hit.t)/80)%2===0;
  const lg=w=>B.lunge&&B.lunge.who===w&&now-B.lunge.t<220?Math.sin((now-B.lunge.t)/220*Math.PI)*7:0;
  if(!B.foeHidden&&!blink('foe'))spr(f.sp,154-lg('foe'),12+lg('foe')*.4,48);
- if(!B.meHidden&&!blink('me'))spr(m.sp,36+lg('me'),62-lg('me')*.4,56,true);
+ if(!B.meHidden&&!blink('me')){let sp=m.sp;if(B.evo){const k=(now-B.evo.t)/1600;sp=Math.floor(now/(140-k*110))%2?B.evo.to:B.evo.from;ctx.fillStyle=`rgba(255,255,255,${.3+.3*Math.sin(now/90)})`;ctx.fillRect(0,0,VW,126)}spr(sp,36+lg('me'),62-lg('me')*.4,56,true)}
  if(B.ball){const b=B.ball,t=now-b.t;
   if(b.ph==='throw'){const p=Math.min(1,t/480);ballAt(50+128*p,100-62*p-Math.sin(p*Math.PI)*42,p*12)}
   else if(b.ph==='shake')ballAt(178,52,Math.sin(t/110)*(Math.floor(t/500)%2?0:.5));
@@ -564,9 +680,10 @@ function drawEnd(now,u){
  for(const c of CONF){ctx.fillStyle=c.c;ctx.fillRect(c.x+Math.sin(now/400+c.o)*6,(c.o+now*c.s/1000)%190-10,3,4)}
  ctx.save();ctx.translate(120,66);ctx.fillStyle=INK;ctx.beginPath();for(let i=0;i<8;i++){const a=i*Math.PI/4+Math.PI/8;ctx.lineTo(Math.cos(a)*30,Math.sin(a)*30)}ctx.fill();
  ctx.fillStyle='#ffcf33';ctx.beginPath();for(let i=0;i<8;i++){const a=i*Math.PI/4+Math.PI/8;ctx.lineTo(Math.cos(a)*27,Math.sin(a)*27)}ctx.fill();
- ctx.fillStyle='#a8923a';ctx.beginPath();for(let i=0;i<8;i++){const a=i*Math.PI/4+Math.PI/8;ctx.lineTo(Math.cos(a)*18,Math.sin(a)*18)}ctx.fill();ctx.fillStyle='#fff6';ctx.fillRect(-10,-12,6,6);ctx.restore();
- txt(`축하해, ${G.name}!`,120,120,16,'#fff','center',INK);
- txt('황금시티 체육관 클리어! 바위 배지 획득',120,138,9,'#ffcf33','center',INK);
+ ctx.fillStyle=u.col||'#a8923a';ctx.beginPath();for(let i=0;i<8;i++){const a=i*Math.PI/4+Math.PI/8;ctx.lineTo(Math.cos(a)*18,Math.sin(a)*18)}ctx.fill();ctx.fillStyle='#fff6';ctx.fillRect(-10,-12,6,6);ctx.restore();
+ if(u.champ)spr(G.party[0].sp,96,42,48);
+ txt(u.champ?`챔피언 ${G.name}!`:`축하해, ${G.name}!`,120,120,16,'#fff','center',INK);
+ txt(u.sub||'',120,138,9,'#ffcf33','center',INK);
  if(now-u.t>800&&Math.floor(now/500)%2)txt('A 버튼을 눌러 계속',120,164,8,'#fff','center');
 }
 
